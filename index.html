@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LashesByYoss</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    header {
+      background-color: #000000;
+      color: #ffffff;
+      padding: 40px;
+      text-align: center;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background-color: #ffffff;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #000;
+    }
+
+    nav a {
+      color: #000000;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      border-bottom: 2px solid #000;
+    }
+
+    .container {
+      padding: 50px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      text-transform: uppercase;
+      border-bottom: 2px solid #000;
+      display: inline-block;
+      padding-bottom: 5px;
+      margin-top: 50px;
+    }
+
+    .services {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .card {
+      border: 1px solid #000;
+      padding: 20px;
+      flex: 1;
+      min-width: 250px;
+    }
+
+    form {
+      margin-top: 30px;
+      display: grid;
+      gap: 15px;
+    }
+
+    input, select, textarea, button {
+      padding: 12px;
+      border: 1px solid #000;
+      font-size: 16px;
+      background-color: #fff;
+      color: #000;
+    }
+
+    button {
+      background-color: #000;
+      color: #fff;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    button:hover {
+      background-color: #333;
+    }
+
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>LashesByYoss</h1>
+  <p>Luxury Lash Experience</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#booking">Book Now</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+  <h2>Welcome</h2>
+  <p>
+    At <strong>LashesByYoss</strong>, we specialize in clean, elegant lash sets
+    designed to enhance your natural beauty.
+  </p>
+
+  <h2 id="services">Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Classic Lashes</h3>
+      <p>Natural, timeless, and effortless.</p>
+    </div>
+    <div class="card">
+      <h3>Hybrid Lashes</h3>
+      <p>The perfect balance of volume and definition.</p>
+    </div>
+    <div class="card">
+      <h3>Volume Lashes</h3>
+      <p>Bold, dramatic, and full glam.</p>
+    </div>
+  </div>
+
+  <h2 id="booking">Online Booking</h2>
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="tel" placeholder="Phone Number" required>
+
+    <select required>
+      <option value="">Select Service</option>
+      <option>Classic Lashes</option>
+      <option>Hybrid Lashes</option>
+      <option>Volume Lashes</option>
+    </select>
+
+    <input type="date" required>
+    <input type="time" required>
+
+    <textarea rows="4" placeholder="Additional Notes"></textarea>
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+  <h2 id="contact">Contact</h2>
+  <p>Email: lashesbyyoss@gmail.com</p>
+  <p>Instagram: @lashesbyyoss</p>
+</div>
+
+<footer>
+  <p>© 2026 LashesByYoss. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
